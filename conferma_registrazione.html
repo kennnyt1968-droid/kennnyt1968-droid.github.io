@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrazione Completata - VeryVips</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            /* Gradiente simile al tema dell'app */
+            background: linear-gradient(to bottom right, #431407, #78350f, #713f12);
+            color: white;
+            padding: 20px;
+        }
+        .card {
+            background: rgba(12, 10, 9, 0.9);
+            backdrop-filter: blur(8px);
+            padding: 2.5rem;
+            border-radius: 1rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            max-width: 450px;
+            text-align: center;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+        }
+        h1 { 
+            margin-top: 0; 
+            color: #fbbf24; /* Amber-400 */
+            margin-bottom: 1rem;
+        }
+        p { 
+            line-height: 1.6; 
+            color: #e5e5e5; 
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+        .icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .button {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.75rem 2rem;
+            background-color: #f59e0b; /* Amber-500 */
+            color: #451a03;
+            text-decoration: none;
+            border-radius: 0.5rem;
+            font-weight: bold;
+            transition: background-color 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+        .button:hover { 
+            background-color: #d97706; 
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <span class="icon">✅</span>
+        <h1>Registrazione Completata!</h1>
+        <p>La tua registrazione è andata a buon fine.</p>
+        <p>Puoi ora utilizzare l'email e la password scelti nella schermata di login per accedere.</p>
+        
+        <!-- Il link punta alla root del sito dove c'è la login -->
+        <a href="/" class="button">Vai alla Login</a>
+    </div>
+
+    <script>
+        // Opzionale: pulisce l'URL dagli hash brutti (#error=...) per pulizia visiva
+        if (window.history.replaceState) {
+            window.history.replaceState(null, null, window.location.pathname);
+        }
+    </script>
+</body>
+</html>
